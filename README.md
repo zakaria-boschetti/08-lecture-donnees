@@ -59,9 +59,9 @@ Si le score de qualité ``SQ`` n'est pas maximal, répéter l'étape 5️⃣ en 
 
 6️⃣ Lorsque les scores ``ST`` et ``SQ`` sont satisfaisants, initialiser les variables d'environnement fournies dans BlackBoard puis pusher le travail pour évaluation
 
-    $ git add .
-    $ git commit -m "un message explicatif"
-    $ git push
+     git add .
+     git commit -m "un message explicatif"
+     git push
 
 > [!CAUTION]
 En cas de soumissions multiples, seule la première est prise en compte.
