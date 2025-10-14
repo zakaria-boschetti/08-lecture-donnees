@@ -26,7 +26,7 @@ def get_list_k(data, k):
     return data[k]
 
 def get_first(l):
-    return l[1]
+    return l[0]
 
 def get_last(l):
     return l[-1]
@@ -45,7 +45,7 @@ def get_sum(l):
 
 
 def main():
-    pass
+    
     data = read_data(FILENAME)
     for i, l in enumerate(data):
         print(i, l)
